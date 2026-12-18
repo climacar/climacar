@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clima Car | Refrigeração Automotiva em Extremoz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- =========================================================
+       CABEÇALHO / MENU
+  ========================================================== -->
+  <header class="bg-white/95 backdrop-blur sticky top-0 z-40 border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2">
+        <span class="w-9 h-9 rounded-lg bg-sky-500 text-white flex items-center justify-center">
+          <i class="fa-solid fa-snowflake text-lg"></i>
+        </span>
+        <div class="leading-tight">
+          <span class="font-extrabold text-xl tracking-tight text-slate-900">CLIMA <span class="text-sky-500">CAR</span></span>
+          <span class="block text-[10px] font-semibold tracking-widest text-slate-500 uppercase">Refrigeração Automotiva</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#servicos" class="hover:text-sky-600 transition">Serviços</a>
+        <a href="#como-funciona" class="hover:text-sky-600 transition">Como Funciona</a>
+        <a href="#orcamento" class="hover:text-sky-600 transition">Pré-Orçamento</a>
+        <a href="#contato" class="hover:text-sky-600 transition">Endereço</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://instagram.com/climacar_refrigeracao" target="_blank" rel="noopener"
+          class="hidden sm:flex items-center justify-center w-9 h-9 rounded-lg bg-slate-100 hover:bg-pink-50 text-slate-700 hover:text-pink-600 transition"
+          aria-label="Instagram @climacar_refrigeracao">
+          <i class="fa-brands fa-instagram text-lg"></i>
+        </a>
+        <a href="#orcamento" class="bg-green-600 hover:bg-green-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition flex items-center gap-2">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Agendar</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       TOPO (HERO)
+  ========================================================== -->
+  <section id="inicio" class="bg-gradient-to-br from-sky-600 via-sky-700 to-blue-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-14 md:py-22 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 bg-cyan-400/20 border border-cyan-300/40 text-cyan-100 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">
+          <i class="fa-solid fa-check-circle text-cyan-300"></i>
+          Diagnóstico Gratuito — Extremoz/RN
+        </div>
+
+        <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
+          Seu ar-condicionado <span class="text-cyan-300">precisa de atenção?</span>
+        </h1>
+        <p class="text-sky-100 text-base md:text-lg mb-8">
+          Mais conforto, segurança e bem-estar para você e seu carro! Atendimento por <strong>hora marcada</strong> ou <strong>ordem de chegada</strong> na R. Maria Júlia Serafim, 409.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button onclick="abrirWhatsAppDireto('Olá! Vim pelo site da Clima Car e gostaria de agendar um horário ou tirar uma dúvida sobre o ar-condicionado do meu carro.')"
+            class="bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2 shadow-lg">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            Chamar no WhatsApp
+          </button>
+          <a href="#contato"
+            class="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-6 py-3.5 rounded-xl transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-location-dot"></i>
+            Como chegar
+          </a>
+        </div>
+      </div>
+
+      <!-- Destaque Diagnóstico Gratuito + Resumo -->
+      <div class="space-y-4">
+        <div class="bg-white text-slate-900 rounded-2xl p-6 shadow-xl border-2 border-cyan-300">
+          <div class="flex items-center gap-4">
+            <div class="w-14 h-14 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-2xl shrink-0">
+              <i class="fa-solid fa-laptop-medical"></i>
+            </div>
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-600">Benefício Clima Car</span>
+              <h2 class="text-2xl font-extrabold leading-tight">DIAGNÓSTICO GRATUITO</h2>
+              <p class="text-sm text-slate-600">Aqui você não paga pelo diagnóstico.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-5 space-y-3">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-couch text-cyan-300 mt-1"></i>
+            <p class="text-sm text-sky-50"><strong>Sala de espera:</strong> aguarde o orçamento na oficina ou vá para casa que enviamos no WhatsApp.</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-screwdriver-wrench text-cyan-300 mt-1"></i>
+            <p class="text-sm text-sky-50"><strong>Peças sob encomenda:</strong> não vendemos peças no balcão, mas encomendamos e instalamos se você desejar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SERVIÇOS PRINCIPAIS
+  ========================================================== -->
+  <section id="servicos" class="max-w-6xl mx-auto px-4 py-16">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-3xl font-bold text-slate-900 mb-3">Nossos Serviços</h2>
+      <p class="text-slate-600">Cuidamos do sistema de refrigeração do seu veículo com diagnóstico transparente antes de qualquer reparo.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-clipboard-check"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Diagnóstico do Sistema</h3>
+        <p class="text-sm text-slate-600">Avaliação completa e <strong>gratuita</strong> para identificar a causa real de falta de refrigeração, ruídos ou vazamentos.</p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-filter"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Troca de Filtros</h3>
+        <p class="text-sm text-slate-600">Substituição do filtro de cabine e higienização para melhorar o fluxo de ar e evitar mau cheiro.</p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-snowflake"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Carga de Gás e Recarga</h3>
+        <p class="text-sm text-slate-600">Testes de pressão, vácuo e recarga correta para restaurar a eficiência do ar-condicionado.</p>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-gears"></i>
+        </div>
+        <h3 class="font-bold text-lg mb-2">Reparos em Geral</h3>
+        <p class="text-sm text-slate-600">Serviços completos em ar-condicionado automotivo: mangueiras, conexões, compressor, condensador e parte elétrica.</p>
+      </div>
+
+      <div class="bg-amber-50 border border-amber-200 rounded-2xl p-6 sm:col-span-2 lg:col-span-2 flex flex-col justify-center">
+        <div class="flex items-center gap-2 text-amber-800 font-bold text-lg mb-2">
+          <i class="fa-solid fa-circle-info"></i>
+          Aviso sobre Peças
+        </div>
+        <p class="text-sm text-amber-900 leading-relaxed">
+          Não vendemos peças na loja (balcão). Nosso foco é a mão de obra especializada em refrigeração automotiva — caso o seu veículo precise de alguma peça nova, podemos encomendá-la para colocar no carro com a sua autorização prévia no orçamento.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       COMO FUNCIONA O ATENDIMENTO
+  ========================================================== -->
+  <section id="como-funciona" class="bg-white border-y border-slate-200 py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl font-bold text-slate-900 mb-3">Como funciona o atendimento</h2>
+        <p class="text-slate-600">Praticidade para você escolher o melhor jeito de trazer o seu carro.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center mx-auto mb-4">1</div>
+          <h3 class="font-bold text-lg mb-2">Agende ou chegue direto</h3>
+          <p class="text-sm text-slate-600">Marque horário pelo WhatsApp ou telefone, ou venha diretamente por <strong>ordem de chegada</strong>.</p>
+        </div>
+
+        <div class="text-center p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center mx-auto mb-4">2</div>
+          <h3 class="font-bold text-lg mb-2">Aguarde ou vá para casa</h3>
+          <p class="text-sm text-slate-600">Fique à vontade na nossa <strong>sala de espera</strong> enquanto fazemos o diagnóstico gratuito — ou deixe o carro e receba o orçamento no WhatsApp.</p>
+        </div>
+
+        <div class="text-center p-6 rounded-2xl bg-slate-50 border border-slate-200">
+          <div class="w-10 h-10 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center mx-auto mb-4">3</div>
+          <h3 class="font-bold text-lg mb-2">Aprovação transparente</h3>
+          <p class="text-sm text-slate-600">Só iniciamos o serviço (e encomendamos peças, se necessário) após a sua aprovação do orçamento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FORMULÁRIO DE PRÉ-ORÇAMENTO (ENVIA PARA O WHATSAPP)
+  ========================================================== -->
+  <section id="orcamento" class="max-w-3xl mx-auto px-4 py-16">
+    <div class="bg-white border border-slate-200 rounded-2xl shadow-sm p-6 md:p-8">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-2">Pré-Orçamento Rápido</h2>
+        <p class="text-slate-600 text-sm">Preencha abaixo para já enviar a mensagem pronta no WhatsApp da Clima Car.</p>
+      </div>
+
+      <form id="formOrcamento" class="space-y-4">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" for="nome">Seu nome</label>
+            <input type="text" id="nome" required placeholder="Ex.: Carlos Silva"
+              class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none" />
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" for="veiculo">Carro (Modelo e Ano)</label>
+            <input type="text" id="veiculo" required placeholder="Ex.: Palio 2015"
+              class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" for="atendimento">Como prefere vir?</label>
+            <select id="atendimento"
+              class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none">
+              <option value="Marcar horário pelo WhatsApp">Marcar horário</option>
+              <option value="Ir por ordem de chegada">Ir por ordem de chegada</option>
+              <option value="Só tirar uma dúvida antes">Só tirar uma dúvida antes</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1" for="espera">Sobre o orçamento</label>
+            <select id="espera"
+              class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm bg-white focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none">
+              <option value="Prefiro aguardar na oficina">Prefiro aguardar na oficina</option>
+              <option value="Prefiro deixar o carro e receber o orçamento pelo WhatsApp">Prefiro deixar o carro e receber no WhatsApp</option>
+              <option value="Ainda vou decidir">Ainda vou decidir</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-semibold text-slate-700 mb-1" for="problema">O que está acontecendo com o ar?</label>
+          <textarea id="problema" rows="3" required placeholder="Ex.: Não está gelando direito, faz barulho quando liga ou precisa trocar o filtro..."
+            class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none"></textarea>
+        </div>
+
+        <button type="submit"
+          class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 rounded-xl transition flex items-center justify-center gap-2 text-base shadow-sm">
+          <i class="fa-brands fa-whatsapp text-xl"></i>
+          Enviar mensagem no WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       RODAPÉ / ENDEREÇO E CONTATOS
+  ========================================================== -->
+  <footer id="contato" class="bg-slate-900 text-slate-300 pt-12 pb-8">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+      <div>
+        <div class="flex items-center gap-2 font-extrabold text-xl text-white mb-2">
+          <i class="fa-solid fa-snowflake text-sky-400"></i>
+          <span>CLIMA <span class="text-sky-400">CAR</span></span>
+        </div>
+        <p class="text-xs uppercase tracking-widest text-slate-400 mb-3">Refrigeração Automotiva</p>
+        <p class="text-sm text-slate-400">
+          Diagnóstico gratuito, troca de filtros e conserto completo de ar-condicionado automotivo.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Endereço e Horário</h4>
+        <p class="text-sm text-slate-400 mb-2">
+          <i class="fa-solid fa-location-dot text-sky-400 mr-2"></i>
+          R. Maria Júlia Serafim, 409 — Extremoz/RN
+        </p>
+        <!-- ALTERE AQUI se quiser ajustar os horários -->
+        <p class="text-sm text-slate-400">
+          <i class="fa-regular fa-clock text-sky-400 mr-2"></i>
+          Seg a Sex: 08h às 18h | Sáb: 08h às 12h
+        </p>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-white mb-3">Fale com a gente</h4>
+        <a href="https://wa.me/5584994597591" target="_blank" rel="noopener" class="block text-sm text-slate-300 hover:text-green-400 transition mb-2">
+          <i class="fa-brands fa-whatsapp text-green-400 mr-2"></i>
+          (84) 99459-7591
+        </a>
+        <a href="https://instagram.com/climacar_refrigeracao" target="_blank" rel="noopener" class="block text-sm text-slate-300 hover:text-pink-400 transition">
+          <i class="fa-brands fa-instagram text-pink-400 mr-2"></i>
+          @climacar_refrigeracao
+        </a>
+      </div>
+    </div>
+
+    <p class="text-center text-xs text-slate-500 pt-6">
+      &copy; 2026 Clima Car Refrigeração Automotiva — Todos os direitos reservados.
+    </p>
+  </footer>
+
+  <!-- =========================================================
+       BOTÃO FLUTUANTE DO WHATSAPP
+  ========================================================== -->
+  <button onclick="abrirWhatsAppDireto('Olá! Vim pelo site da Clima Car e gostaria de informações sobre conserto de ar-condicionado automotivo.')"
+    aria-label="Falar no WhatsApp"
+    class="fixed bottom-5 right-5 z-50 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center text-3xl transition hover:scale-105">
+    <i class="fa-brands fa-whatsapp"></i>
+  </button>
+
+  <!-- =========================================================
+       SCRIPT DO WHATSAPP
+  ========================================================== -->
+  <script>
+    const NUMERO_WHATSAPP = "5584994597591";
+
+    function abrirWhatsAppDireto(mensagem) {
+      const url = `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(mensagem)}`;
+      window.open(url, "_blank");
+    }
+
+    document.getElementById("formOrcamento").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const nome = document.getElementById("nome").value.trim();
+      const veiculo = document.getElementById("veiculo").value.trim();
+      const atendimento = document.getElementById("atendimento").value;
+      const espera = document.getElementById("espera").value;
+      const problema = document.getElementById("problema").value.trim();
+
+      const mensagem =
+        `Olá! Vim pelo site da Clima Car e gostaria de um pré-orçamento:\n\n` +
+        `👤 *Nome:* ${nome}\n` +
+        `🚗 *Veículo:* ${veiculo}\n` +
+        `📅 *Atendimento:* ${atendimento}\n` +
+        `⏳ *Orçamento:* ${espera}\n` +
+        `🔧 *Problema:* ${problema}`;
+
+      abrirWhatsAppDireto(mensagem);
+    });
+  </script>
+</body>
+</html>
+
